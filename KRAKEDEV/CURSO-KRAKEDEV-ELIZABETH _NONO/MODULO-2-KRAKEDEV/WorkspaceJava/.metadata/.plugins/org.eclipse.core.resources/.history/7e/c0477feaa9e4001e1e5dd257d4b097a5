@@ -1,0 +1,10 @@
+package com.cmc.respaso.entidades;
+
+public class testValidacion {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,39 @@
+body {
+    text-align: center;
+    background-color: #ad0000;
+    background-image: url("../img/cancel.png");
+  }
+  
+  .container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .info{
+    color: #fff; 
+    font-size: 25px;
+    margin-top: 20%;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+  }
+
+  a {
+    text-decoration: none;
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+  }
+
+  button{
+    background-color: #1f1dbe;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    border: 1px solid whitesmoke;
+  }
+  
+ button:hover {
+    background-color: #45a1df;
+ }

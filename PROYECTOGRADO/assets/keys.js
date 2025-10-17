@@ -1,0 +1,4 @@
+export default {
+    public: "pk_test_51PRzfr09HgjrSWaVhcEZTVDcXiwetTJ9xgruDPTgQZB9qr0IJY77qW6cdNQeIgl7i3UrUeeCCMi8EY7n2MjN4JXK00DmwnLBJW",
+    secret: "sk_test_51PRzfr09HgjrSWaVzaXTDZnDXMa5JbGApneevz9RYfOI0EZb85t2Ksd4hfWbupJxkoDujWYGIXiW9nCbAvx6rdCB00XW3ayoKO"
+}

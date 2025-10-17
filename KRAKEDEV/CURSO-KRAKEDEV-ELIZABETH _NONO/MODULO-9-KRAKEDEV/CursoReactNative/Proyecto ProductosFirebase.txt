@@ -1,0 +1,23 @@
+Proyecto: ProductosFirebase
+
+React Native
+
+@react-navigation/native
+
+@react-navigation/native-stack
+
+react-native-screens
+
+react-native-safe-area-context
+
+Elementos
+
+@rneui/base
+
+react-native-vector-icons
+
+FIREBASE
+
+Utilizar el proyecto Firebase creado en el video anterior
+
+Registrando una nueva App

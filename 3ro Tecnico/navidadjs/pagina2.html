@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paseo de Navidad</title>
+
+    <script src="pagina2.js"></script>
+
+<style>
+
+html, body {
+
+background-image:url(fondo1.png);
+background-size:cover;
+    background-repeat:no-repeat;
+
+}
+
+.datos {
+background-color:white;
+width:510px;
+height:440px;
+font-size: 30px;
+color: black;
+font-family: Arial, Helvetica, sans-serif;
+position:absolute;
+top:5%;
+left:15%;
+padding-left: 30px;
+}
+
+.datos2 {
+    background-color:white;
+width:660px;
+height:860px;
+font-size: 30px;
+color: black;
+font-family: Arial, Helvetica, sans-serif;
+position:absolute;
+top:5%;
+left:50%;
+padding-left: 30px;
+}
+
+.valores{
+    font-size:20px;
+    font-family:arial;
+    width:640px;
+    height:220px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="datos">
+    <h2>Programa de Navidad</h2>  
+        <form id="miFormulario">
+            <label for="">Nombre:</label>
+            <input type="text" id="nombre" required><br>
+            
+            <label for="">Cédula:</label>
+            <input type="text" id="cedula" required><br>
+            
+            <label for="">Correo Electrónico:</label>
+            <input type="email" id="correo" required><br>
+            
+            <label for="">Teléfono:</label>
+            <input type="text" id="telefono" required><br>
+            
+            <input type="submit">
+        </form>
+    </div>
+
+<div class="datos2">
+    <h2>Comprar Boletos</h2>
+
+    <div class="valores">
+        <h3>Valor de los Boletos</h3>
+        <h4>Adultos: $2.00</h4>
+        <h4>Tercera Edad y Mujeres Embarazadas: $1.50</h4>
+        <h4>Niños/as: $1.00</h4>   
+    </div> 
+
+
+    <p><label for="">Adultos</label>
+    <input type="text" id="adultos"></p>
+
+    <p><label for="">Tercera edad y Embarazadas</label>
+    <input type="text" id="edadmujer"></p>
+
+    <p><label for="">Niños/as</label>
+    <input type="text" id="niños"></p>
+
+    <p><label for="">Subtotal:</label>
+    <input type="text" id="subtotal" ></p>
+
+    <p><label for="">Total:</label>
+    <input type="text" id="total"><p>
+
+        <input type="button" value="SUMAR" onclick="calcular();"/>
+    </div>
+
+</body>
+</html>

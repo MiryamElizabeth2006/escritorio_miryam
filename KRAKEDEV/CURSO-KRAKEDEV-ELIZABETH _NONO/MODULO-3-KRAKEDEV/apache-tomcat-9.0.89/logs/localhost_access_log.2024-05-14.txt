@@ -1,0 +1,7 @@
+0:0:0:0:0:0:0:1 - - [14/May/2024:22:21:07 -0500] "GET /inventarios/rest/productos/buscar/M HTTP/1.1" 500 4929
+0:0:0:0:0:0:0:1 - - [14/May/2024:22:24:59 -0500] "GET /inventarios/rest/proveedores/buscar/J HTTP/1.1" 500 4929
+0:0:0:0:0:0:0:1 - - [14/May/2024:22:29:47 -0500] "GET /inventarios/rest/productos/buscar/M HTTP/1.1" 500 719
+0:0:0:0:0:0:0:1 - - [14/May/2024:22:34:26 -0500] "GET /inventarios/rest/productos/buscar/M HTTP/1.1" 500 719
+0:0:0:0:0:0:0:1 - - [14/May/2024:22:37:14 -0500] "GET /inventarios/rest/productos/buscar/M HTTP/1.1" 200 501
+0:0:0:0:0:0:0:1 - - [14/May/2024:23:16:22 -0500] "GET /inventarios/rest/productos/crear HTTP/1.1" 405 693
+0:0:0:0:0:0:0:1 - - [14/May/2024:23:17:24 -0500] "POST /inventarios/rest/productos/crear HTTP/1.1" 200 -

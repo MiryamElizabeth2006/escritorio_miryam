@@ -1,0 +1,16 @@
+package com.cmc.respaso.test;
+
+import com.cmc.respaso.entidades.Estudiante;
+
+public class testEstudiante {
+
+	public static void main(String[] args) {
+		Estudiante nota1 = new Estudiante("Jhon");
+		nota1.Calificar(7);
+		
+		System.out.println("Nombre: "+nota1.getNombre());
+		System.out.println("Nota: "+nota1.getNota());
+		System.out.println("Resultado: "+nota1.getResultado());
+	}
+
+}

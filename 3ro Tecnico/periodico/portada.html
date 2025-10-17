@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Périodico del Colegio</title>
+    <style>
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: rgb(241, 193, 193);
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: rgb(136, 41, 18);
+    color: #050505;
+    text-align: center;
+    padding: 10px;
+    font-size: 30px;
+}
+
+nav {
+    background-color: white;
+    text-align: center;
+    
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    color: black;
+}
+
+nav li {
+    display: inline;
+    margin-right: 20px;
+    font-size: 30px;
+    
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    color: black;
+}
+
+.destacado {
+    text-align: center;
+    margin: 20px;
+}
+
+/*.destacado img {
+    width: 100%;
+    height: auto;
+}*/
+
+.columnas {
+    display: flex;
+    justify-content: space-around;
+}
+
+.columnas article {
+    width: 30%;
+    margin: 10px;
+}
+
+footer {
+    background-color: rgb(136, 41, 18);
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    position: absolute;
+    top: 153%;
+    left:0%;
+    width: 1863px;
+}
+
+footer a {
+    font-size: 18px;
+    color:rgb(56, 16, 6);
+}
+
+h2{
+    font-size: 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #050505;
+}
+h3 {
+    font-size: 25px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: black;
+}
+
+p {
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #0a0808;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Periódico Digital del Colegio Réplica Juan Pío Montúfar</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">Infraestructura</a></li>
+            <li><a href="#">Deportes</a></li>
+            <li><a href="votaciones.html">Votaciones</a></li>
+        </ul>
+    </nav>
+
+    
+    <center> <section class="destacado">
+        <img id="img1" src="votacionescolegio.png" alt="votaciones" width="300px" height="400px">
+        <h2>“Estudiantes Eligen a sus Representantes: Para el Consejo Estudiantil”</h2>
+        <p>Los niños, niñas, señores y señoritas asistieron a votar el 15 de noviembre de 2023 en los laboratorios de cómputo.</p>
+    </section></center>
+
+    
+    <section class="columnas">
+        <article>
+            <center><img id="img2" src="infraestructura.jpg" alt="infraestructura" width="300px" height="400px"></center>
+            <h3>"Réplica Montúfar en Retrospectiva: Un Legado Construido en su Infraestructura"</h3>
+            <p>Las instalaciones del colegio tienen mucho que decir; cada aula de clases es igual pero a la vez diferente, y cada espacio es importante en el colegio.</p>
+        </article>
+       <!-- Repite para más noticias -->
+       <article>
+        <center><img id="img3" src="deportes.jpg" alt="deportes" width="300px" height="400px"></center>
+        <h3>"Réplica Montúfar Brilla en el Campo: Resumen de los Últimos Logros Deportivos"</h3>
+        <p>Los deportes en el colegio han comenzado desde que el año empezó; se ha elegido el equipo del colegio y en estos momentos se encuentran en prácticas.</p>
+    </article>
+    </section>
+
+     
+    <footer>
+        <p>Síguenos en:</p>
+        <ul>
+            <center><a href="https://www.facebook.com/profile.php?id=61553551124689">Facebook</a></center>
+        </ul>
+        <p>Contacto: replicamontufarperiodicodigita@gmail.com</p>
+    </footer>
+    
+</body>
+</html>

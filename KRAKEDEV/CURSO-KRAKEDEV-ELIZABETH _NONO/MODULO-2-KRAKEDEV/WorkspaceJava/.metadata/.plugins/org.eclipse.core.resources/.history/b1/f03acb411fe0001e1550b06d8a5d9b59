@@ -1,0 +1,13 @@
+package com.krakedev;
+
+public class TestProducto {
+
+	public static void main(String[] args) {
+		// Crear 3 varables y referenciarlas a la clase productos
+		Producto productoA = new Producto();
+		Producto productoB = new Producto();
+		Producto productoC = new Producto();
+		
+	}
+
+}

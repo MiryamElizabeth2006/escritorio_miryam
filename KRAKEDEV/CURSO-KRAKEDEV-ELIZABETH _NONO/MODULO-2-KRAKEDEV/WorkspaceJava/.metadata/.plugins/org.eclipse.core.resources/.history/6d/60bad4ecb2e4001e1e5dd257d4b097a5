@@ -1,0 +1,11 @@
+package com.cmc.respaso.entidades;
+
+public class Estudiante {
+	private String nombre;
+	private double nota;
+	private String resultado;
+	
+	public void Estudiante(String nombre) {
+		this.nombre = nombre;
+	}
+}

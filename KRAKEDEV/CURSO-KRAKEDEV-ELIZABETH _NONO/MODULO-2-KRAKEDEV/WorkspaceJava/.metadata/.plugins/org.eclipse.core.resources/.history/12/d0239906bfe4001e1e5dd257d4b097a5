@@ -1,0 +1,21 @@
+package com.cmc.respaso.test;
+
+import com.cmc.respaso.entidades.Producto;
+
+public class testProducto {
+
+	public static void main(String[] args) {
+		Producto producto1 = new Producto("Queso Crema", 6.50);
+		double descuento
+		producto1.setPrecio(6.50);
+		producto1.calcularPrecioPromo(12);
+		
+		System.out.println("----------------------Producto1--------------------");
+		System.out.println("Nombre del Producto: "+producto1.getNombre());
+		System.out.println("Precio"+ producto1.getPrecio());
+		System.out.println("Descuento");
+		System.out.println("");
+		System.out.println("----------------------Producto1--------------------");
+	}
+
+}

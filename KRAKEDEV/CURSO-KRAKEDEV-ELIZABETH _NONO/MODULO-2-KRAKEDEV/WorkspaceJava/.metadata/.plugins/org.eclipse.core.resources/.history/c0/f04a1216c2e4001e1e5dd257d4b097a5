@@ -1,0 +1,15 @@
+package com.cmc.respaso.entidades;
+
+public class Item {
+	private String nombre;
+	private int productosActuales;
+	private int productosDevueltos;
+	private int productosVendidos;
+	
+	public void imprimir() {
+		System.out.println("Nombre: "+nombre);
+		System.out.println("Productos Actuales: "+productosActuales);
+		System.out.println("Productos Devuletos: "+productosDevueltos);
+		System.out.println("Productos Vendidos: "+productosVendidos);
+	}
+}

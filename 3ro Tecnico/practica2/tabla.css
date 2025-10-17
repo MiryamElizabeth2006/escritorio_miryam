@@ -1,0 +1,15 @@
+html, body {
+    background-color: fuchsia;
+}
+
+table {
+    background-color: palevioletred;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular',
+    'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h1 {
+    font-size: 60px;
+    font-family: 'Times New Roman', Times, serif;
+    color: aliceblue;
+}

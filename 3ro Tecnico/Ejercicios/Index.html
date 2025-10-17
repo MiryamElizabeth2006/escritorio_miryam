@@ -1,0 +1,143 @@
+<html>
+     <head>
+         <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>Creacion de Productos</title>
+         <script src="index.js"></script>
+         <script>
+           function atributoimagen (){
+               let archivo = document.querySelector('#Archivo');
+               archivo.addEventListener('change',() => {
+                 document.querySelector('Nombre').innerHTML = archivo.files[0].name;
+               })
+           }
+         </script>
+         <style>
+             .file input{
+                 display: none;
+             }
+             .file label{
+                display: block;
+                padding: 10px;
+                border: 2px solid rgb(109, 233, 125);
+                border-radius: 5px;
+                font-family:Verdana, Geneva, Tahoma, sans-serif ;
+             }
+     
+         th, td {
+           padding: 12px;
+           text-align: left;
+           border-bottom: 1px solid #ddd;
+         }
+     
+         th {
+           background-color: #f2f2f2;
+         }
+     
+         th, td, input, select, button {
+           font-size: 14px;
+         }
+     
+         .boton :hover {
+           padding: 8px 16px;
+           cursor: pointer;
+         }
+     
+         .boton :active{
+           background-color: #3498db;
+           color: white;
+         }
+         th, td {
+           padding: 12px;
+           text-align: left;
+           border-bottom: 1px solid #ddd;
+         }
+     
+         th {
+           background-color: #f2f2f2;
+         }
+     
+         th, td, input, select, button {
+           font-size: 14px;
+         }
+         
+       
+         </style>
+     </head>
+     <body>
+       <div style="margin-top:150px; background-color: rgba(236, 161, 9, 0.555);border-radius: 10px;padding: 30px;"><a href="#ancla">   
+        <br><b style="background-color:white;padding:15px;border-radius:100px;color:blue;margin-left:100px;margin-left:1300px;">EDITAR   <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-down" viewBox="0 0 16 16">
+        <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/>
+       </svg></b><br><br></a>
+         </div> 
+         
+         <div style="background-color: rgb(255, 255, 255);margin-left: 100px;margin-right: 100px;padding-right: 100px;padding-left: 100px;padding-bottom: 100px;padding-top: 30px;font-family: Verdana, Geneva, Tahoma, sans-serif;"><br id="ancla"><h1 style="color: darkblue;font-family: Verdana, Geneva, Tahoma, sans-serif;">Editacion de Sistema</h1>
+           <div style="display: flex;flex-direction: row;">
+             <div>
+               <div> 
+                   <h2>Campo 1:</h2>
+                   <input type="text"id="Nombre" placeholder="Nombre del Propducto" style="padding: 10px;padding-right: 165px;" required>
+               </div>
+               <hr>
+               <div>
+                   <h2>Campo 2:</h2>
+                   <input type="text" pattern="[$]{1}[#]{1}[$]{1}[0-9]{5}"style="padding: 10px;padding-right: 165px;"  minlength="8" maxlength="8"id="Codigo" placeholder="Codigo del Producto" required>
+               </div>
+               <hr>
+               <div>
+                   <h2>Campo 3:</h2>
+                   <input type="text" id="Stock" placeholder="Stock del Producto"   style="padding: 10px;padding-right: 165px;"  required>
+               </div>
+               <hr>
+               <div>
+                   <h2  >Campo 4:</h2>
+                   <input type="text" id="Precio" placeholder="Precio de Venta "     style="padding: 10px;padding-right: 165px;"  required>
+               </div>
+               <hr>
+               <div>
+                   <h2>Campo 5:</h2>
+                   <hr>
+     
+     
+                   <section>
+                       <form>
+                           <div class="file">
+                               <h3 id="Nombre"></h3>
+                               <label for="Archivo"> Elige una Imagen</label required>
+                               <input type="file" id="Archivo" name="archivo" accept="image/*">
+                           </div>
+                       </form>
+                   </section>
+        
+     
+     
+     
+     
+               </div>
+               <div style="display: flex;flex-direction: row;">
+                 <input type="button" value="Añadir"class="boton" style="padding: 10px;padding-left: 65px;padding-right: 65px;background-position: left;margin-top: 15px;border-radius: 5px;border:3px solid rgb(0, 140, 255);background-color:rgb(255, 255, 255) ;" onclick="agregarEstudiante();"/>
+                 <input type="submit"  style="padding: 10px;padding-left: 65px;padding-right: 65px;background-position: left;margin-top: 15px;border-radius: 5px;border:3px solid rgb(255, 0, 0);background-color:rgb(255, 255, 255) ;"/>
+               </div>
+               <p id="Acciones"></p>
+           </div>
+           
+           <div>
+               <table border="1" style="width: 100%;
+               border-collapse: collapse;
+               margin-bottom: 20px;margin-left: 30px;margin-top: 68px;">
+                   <tr>
+                     <th >Nombre (Producto).</th>
+                     <th >Codigo (Producto).</th>
+                     <th >Stock  (Producto).</th>
+                     <th >Precio $(Producto). </th>
+                     <th >Imagen (Producto).</th>
+                     <th >Acciones</th>
+                   </tr>
+                   <tbody id="studentTable">
+                   </tbody>
+                 </table>
+           </div>
+       </div>       
+     </div> 
+     </body>
+     </html>

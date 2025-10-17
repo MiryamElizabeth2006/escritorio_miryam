@@ -1,0 +1,23 @@
+package com.cmc.respaso.test;
+
+import com.cmc.respaso.entidades.Item;
+
+public class testItem {
+
+	public static void main(String[] args) {
+		Item productos1 = new Item();
+		
+		productos1.setNombre("Papas");
+		productos1.setProductosActuales(20);
+		productos1.vender(5);
+		productos1.devolver(2);
+		
+		//Productos Modificados
+		
+		System.out.println("Nombre: "+productos1.getNombre());
+		System.out.println("Productos Actuales: "+productos1.getProductosActuales());
+		System.out.println("Productos Devueltos: "+productos1.getProductosDevueltos());
+		System.out.println("Productos Vendidos: "+productos1.getProductosVendidos ());
+	}
+
+}

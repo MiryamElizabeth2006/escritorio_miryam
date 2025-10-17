@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.contenedor__todo {
+  width: 400px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.caja__trasera {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  border-bottom: 2px solid #ccc;
+}
+
+.caja__trasera div {
+  text-align: center;
+}
+
+.formulario__login,
+.formulario__register {
+  padding: 40px;
+}
+
+.formulario__login h2,
+.formulario__register h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.formulario__login input,
+.formulario__register input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+.formulario__login button,
+.formulario__register button {
+  width: 100%;
+  padding: 15px;
+  background-color: #007bff;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.formulario__login button:hover,
+.formulario__register button:hover {
+  background-color: #0056b3;
+}
+
+/* Fondo de pantalla animado :) */
+.video-container {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.video-background {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  transform: translate(-50%, -50%);
+}
+
+/* Estilos para los botones DE QUIERES INICIAR SECION Y REGIISTRO*/
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+/* Estilos para el hover */
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Animación al hacer clic */
+button:active {
+  transform: scale(0.95);
+}

@@ -1,0 +1,6 @@
+saludar = function(){
+    //Este es el cuerpo de la  función
+
+    console.log("Hola desde la consola");
+    console.log("Hola desde aqui");
+}

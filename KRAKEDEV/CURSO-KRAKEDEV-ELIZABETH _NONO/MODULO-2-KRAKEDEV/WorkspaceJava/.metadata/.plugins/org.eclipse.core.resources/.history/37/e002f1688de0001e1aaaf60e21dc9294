@@ -1,0 +1,32 @@
+package com.krakedev;
+
+public class TestCuadrado {
+
+	public static void main(String[] args) {
+		Cuadrado aC1 = new Cuadrado();
+		Cuadrado aC2 = new Cuadrado();
+		Cuadrado aC3 = new Cuadrado();
+		
+		Cuadrado pC1 = new Cuadrado();
+		Cuadrado pC2 = new Cuadrado();
+		Cuadrado pC3 = new Cuadrado();
+		
+		double areaC1;
+		double areaC2;
+		double areaC3;
+		
+		double perimetroC1;
+		double perimetroC2;
+		double perimetroC3;
+		
+		 aC1.lado = 5;
+		 aC2.lado = 3;
+		 aC3.lado = 10;
+		 
+		 pC1.lado = 5;
+		 pC2.lado = 3;
+		 pC3.lado = 10;
+	}
+	
+	 
+}

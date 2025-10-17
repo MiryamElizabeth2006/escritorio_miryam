@@ -1,0 +1,10 @@
+package com.krakedv.demo.test;
+
+public class testProducto {
+
+	public static void main(String[] args) {
+	
+
+	}
+
+}

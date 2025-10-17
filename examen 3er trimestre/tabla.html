@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tabla de Mascotas</title>
+  <style>
+    body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        background: #f2f2f2;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: center;
+    }
+    th {
+      background-color: #4cacaf;
+      color: white;
+    }
+    img {
+      max-width: 100px;
+    }
+    select, button {
+      margin-top: 10px;
+      padding: 8px;
+      font-size: 16px;
+    }
+    #videoContainer {
+      margin-top: 20px;
+      display: none;
+    }
+    iframe {
+      width: 100%;
+      max-width: 600px;
+      height: 340px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1><center>Tabla de mascotas</center></h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Nombre</th>
+        <th>Raza</th>
+        <th>Edad</th>
+        <th>Género</th>
+        <th>Imagen</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Max</td>
+        <td>Labrador</td>
+        <td>3 años</td>
+        <td>Macho</td>
+        <td><img src="labrador.png" alt="Labrador"></td>
+      </tr>
+      <tr>
+        <td>Luna</td>
+        <td>Persa</td>
+        <td>2 años</td>
+        <td>Hembra</td>
+        <td><img src="gato persa.png" alt="Gato Persa"></td>
+      </tr>
+      <tr>
+        <td>Rocky</td>
+        <td>Bulldog</td>
+        <td>4 años</td>
+        <td>Macho</td>
+        <td><img src="bulldog.png" alt="Bulldog"></td>
+      </tr>
+      <tr>
+        <td>Mimi</td>
+        <td>Siames</td>
+        <td>1 año</td>
+        <td>Hembra</td>
+        <td><img src="siames.png" alt="Siames"></td>
+      </tr>
+      <tr>
+        <td>Coco</td>
+        <td>Cacatúa</td>
+        <td>2 años</td>
+        <td>Macho</td>
+        <td><img src="cacatua.png" alt="Cacatúa" width="100"></td>
+      </tr>
+      <tr>
+        <td>Nemo</td>
+        <td>Pez Payaso</td>
+        <td>1 año</td>
+        <td>Macho</td>
+        <td><img src="pez-payaso.png" alt="Pez Payaso" width="100"></td>
+      </tr>
+      <tr>
+        <td>Thor</td>
+        <td>Hámster Sirio</td>
+        <td>6 meses</td>
+        <td>Macho</td>
+        <td><img src="hamster.png" alt="Hámster" width="100"></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>Elija el tipo de mascota:</h3>
+  <select id="mascotaSelect">
+    <option value="">-- Seleccione una mascota --</option>
+    <option value="Max">Max</option>
+    <option value="Luna">Luna</option>
+    <option value="Rocky">Rocky</option>
+    <option value="Mimi">Mimi</option>
+    <option value="Coco">Coco</option>
+    <option value="Nemo">Nemo</option>
+    <option value="Thor">Thor</option>
+  </select>
+
+  <div id="videoContainer">
+    <h4>Video de la mascota seleccionada:</h4>
+    <iframe id="mascotaVideo" src="" allowfullscreen></iframe>
+  </div>
+
+  <script>
+    const videos = {
+      Max: "videos/labrador.mp4",
+      Luna: "videos/persa.mp4",
+      Rocky: "videos/bulldog.mp4",
+      Mimi: "videos/siames.mp4",
+      Coco: "videos/cacatua.mp4",
+      Nemo: "videos/pez payaso.mp4",
+      Thor: "videos/hamster.mp4"
+    };
+
+    const select = document.getElementById("mascotaSelect");
+    const videoContainer = document.getElementById("videoContainer");
+    const videoFrame = document.getElementById("mascotaVideo");
+
+    select.addEventListener("change", function() {
+      const selected = select.value;
+      if (videos[selected]) {
+        videoFrame.src = videos[selected];
+        videoContainer.style.display = "block";
+      } else {
+        videoContainer.style.display = "none";
+        videoFrame.src = "";
+      }
+    });
+  </script>
+
+</body>
+</html>

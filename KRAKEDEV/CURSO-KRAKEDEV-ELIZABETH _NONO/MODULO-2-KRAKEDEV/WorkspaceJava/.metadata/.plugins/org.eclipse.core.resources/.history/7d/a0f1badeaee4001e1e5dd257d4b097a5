@@ -1,0 +1,20 @@
+package com.cmc.respaso.test;
+
+import com.cmc.respaso.entidades.Validacion;
+
+public class testValidacion {
+
+	@SuppressWarnings("unlikely-arg-type")
+	public static void main(String[] args) {
+		Validacion validacion1 = new Validacion();
+
+		validacion1.validarMonto(10);
+		validacion1.validarMonto(-5);
+		if(validacion1.equals(true)) {
+			System.out.println("El monto es correcto");
+		}else if (validacion1.equals(false)) {
+			System.out.println("El monto es incorrecto");
+		}
+	}
+
+}

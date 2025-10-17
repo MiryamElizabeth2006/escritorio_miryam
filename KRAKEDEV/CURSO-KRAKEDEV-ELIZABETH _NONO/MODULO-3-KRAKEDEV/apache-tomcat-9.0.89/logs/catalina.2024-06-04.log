@@ -1,0 +1,63 @@
+04-Jun-2024 10:26:19.682 SEVERE [1] org.apache.catalina.startup.Bootstrap.main Init exception
+	java.lang.ClassNotFoundException: org.apache.catalina.startup.Catalina
+		at java.base/java.net.URLClassLoader.findClass(URLClassLoader.java:445)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:593)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+		at org.apache.catalina.startup.Bootstrap.init(Bootstrap.java:261)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:442)
+04-Jun-2024 10:28:57.364 SEVERE [1] org.apache.catalina.startup.Bootstrap.main Init exception
+	java.lang.ClassNotFoundException: org.apache.catalina.startup.Catalina
+		at java.base/java.net.URLClassLoader.findClass(URLClassLoader.java:445)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:593)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+		at org.apache.catalina.startup.Bootstrap.init(Bootstrap.java:261)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:442)
+04-Jun-2024 10:38:12.634 SEVERE [1] org.apache.catalina.startup.Bootstrap.main Init exception
+	java.lang.ClassNotFoundException: org.apache.catalina.startup.Catalina
+		at java.base/java.net.URLClassLoader.findClass(URLClassLoader.java:445)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:593)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+		at org.apache.catalina.startup.Bootstrap.init(Bootstrap.java:261)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:442)
+04-Jun-2024 10:38:22.698 SEVERE [1] org.apache.catalina.startup.Bootstrap.main Init exception
+	java.lang.ClassNotFoundException: org.apache.catalina.startup.Catalina
+		at java.base/java.net.URLClassLoader.findClass(URLClassLoader.java:445)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:593)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+		at org.apache.catalina.startup.Bootstrap.init(Bootstrap.java:261)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:442)
+04-Jun-2024 12:13:07.346 SEVERE [1] org.apache.catalina.startup.Bootstrap.main Init exception
+	java.lang.ClassNotFoundException: org.apache.catalina.startup.Catalina
+		at java.base/java.net.URLClassLoader.findClass(URLClassLoader.java:445)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:593)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+		at org.apache.catalina.startup.Bootstrap.init(Bootstrap.java:261)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:442)
+04-Jun-2024 12:15:02.806 SEVERE [1] org.apache.catalina.startup.Bootstrap.main Init exception
+	java.lang.ClassNotFoundException: org.apache.catalina.startup.Catalina
+		at java.base/java.net.URLClassLoader.findClass(URLClassLoader.java:445)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:593)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+		at org.apache.catalina.startup.Bootstrap.init(Bootstrap.java:261)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:442)
+04-Jun-2024 12:18:12.468 SEVERE [1] org.apache.catalina.startup.Bootstrap.main Init exception
+	java.lang.ClassNotFoundException: org.apache.catalina.startup.Catalina
+		at java.base/java.net.URLClassLoader.findClass(URLClassLoader.java:445)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:593)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+		at org.apache.catalina.startup.Bootstrap.init(Bootstrap.java:261)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:442)
+04-Jun-2024 12:18:17.746 SEVERE [1] org.apache.catalina.startup.Bootstrap.main Init exception
+	java.lang.ClassNotFoundException: org.apache.catalina.startup.Catalina
+		at java.base/java.net.URLClassLoader.findClass(URLClassLoader.java:445)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:593)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+		at org.apache.catalina.startup.Bootstrap.init(Bootstrap.java:261)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:442)
+04-Jun-2024 12:18:36.648 SEVERE [1] org.apache.catalina.startup.Bootstrap.main Init exception
+	java.lang.ClassNotFoundException: org.apache.catalina.startup.Catalina
+		at java.base/java.net.URLClassLoader.findClass(URLClassLoader.java:445)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:593)
+		at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+		at org.apache.catalina.startup.Bootstrap.init(Bootstrap.java:261)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:442)

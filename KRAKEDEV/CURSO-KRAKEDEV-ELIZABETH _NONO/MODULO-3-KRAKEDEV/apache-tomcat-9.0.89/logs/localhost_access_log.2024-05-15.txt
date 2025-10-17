@@ -1,0 +1,12 @@
+0:0:0:0:0:0:0:1 - - [15/May/2024:09:49:24 -0500] "POST /inventarios/rest/pedidos/registrar HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [15/May/2024:09:50:23 -0500] "POST /inventarios/rest/pedidos/registrar HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [15/May/2024:10:28:31 -0500] "POST /inventarios/rest/pedidos/registrar HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [15/May/2024:10:31:52 -0500] "POST /inventarios/rest/pedidos/registrar HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [15/May/2024:10:37:44 -0500] "POST /inventarios/rest/pedidos/registrar HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [15/May/2024:11:17:05 -0500] "POST /inventarios/rest/pedidos/registrar HTTP/1.1" 500 14812
+0:0:0:0:0:0:0:1 - - [15/May/2024:11:18:56 -0500] "POST /inventarios/rest/pedidos/registrar HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [15/May/2024:11:49:05 -0500] "PUT /inventarios/rest/pedidos/recibir HTTP/1.1" 500 4520
+0:0:0:0:0:0:0:1 - - [15/May/2024:11:55:59 -0500] "POST /inventarios/rest/pedidos/registrar HTTP/1.1" 200 -
+0:0:0:0:0:0:0:1 - - [15/May/2024:11:57:56 -0500] "PUT /inventarios/rest/pedidos/recibir HTTP/1.1" 500 4520
+0:0:0:0:0:0:0:1 - - [15/May/2024:11:59:28 -0500] "PUT /inventarios/rest/pedidos/recibir HTTP/1.1" 500 4520
+0:0:0:0:0:0:0:1 - - [15/May/2024:12:13:22 -0500] "PUT /inventarios/rest/pedidos/recibir HTTP/1.1" 500 4520
